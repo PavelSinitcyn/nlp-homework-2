@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Спектр · Персональная RSS-лента</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/logo.svg"></head>
+<body>
+<header><div class="wrap bar">
+<button class="brand" onclick="go('feed')"><img src="/logo.svg" alt="">Спектр</button>
+<nav id="nav"></nav>
+<div class="account"><button class="primary" id="publish" onclick="publish()">＋ Написать пост</button><button id="avatar" onclick="account()" title="Профиль"></button></div>
+</div></header>
+<main class="wrap"><div class="head"><div><h1 id="heading">Моя лента</h1><div id="status" role="status">Подключение…</div></div><div class="tools" id="tools"></div></div>
+<div class="layout"><section><div id="tabs"></div><div id="content"></div></section><aside id="side"></aside></div>
+</main><dialog id="modal"></dialog><div id="toast" role="status"></div><script src="/ui.js"></script>
+</body></html>
